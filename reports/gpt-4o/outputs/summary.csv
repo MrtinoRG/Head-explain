@@ -1,0 +1,145 @@
+layer,head,explanation,sim_score,cluster_id,cluster_label
+9,0,"This head focuses on named entities and specific awards or accolades, highlighting their significance in context.",8.78527068695415,15,Named entities and titles in professional contexts
+0,11,"This head focuses on the beginning of text segments, indicating new topics or contexts.",8.143634179468028,2,Beginning-of-sequence and context initiation
+1,11,"This head focuses on delimiter tokens, particularly quotation marks and commas, within lists or sequences of named entities or items.",6.765285144766095,24,"Lists, sequences, and connecting punctuation"
+10,6,"This head focuses on titles and roles of individuals, particularly in political or organizational contexts.",6.23803756371239,15,Named entities and titles in professional contexts
+8,2,"This head focuses on punctuation and delimiters that signal the end of clauses or sentences, indicating structural boundaries.",4.659484377585841,4,Punctuation and temporal expressions in sentences
+11,5,"This head focuses on causal and explanatory phrases, often introduced by 'How' or similar discourse markers.",3.88500367742241,-1,Unclustered
+9,8,"This head focuses on temporal expressions, particularly specific dates and years, within historical or significant event contexts.",3.823631095931686,8,Temporal expressions and historical dates
+1,8,"This head focuses on the beginning-of-sequence token, indicating the start of new semantic content or context.",3.5667134531111127,2,Beginning-of-sequence and context initiation
+0,1,"This head focuses on named entities and specific temporal expressions, such as historical figures, organizations, and precise dates.",3.5444017764085993,-1,Unclustered
+11,6,"This head focuses on the semantic content of proper nouns, particularly names of people, attending to their components.",3.2818811262023595,7,Semantic content of proper nouns and titles
+0,3,"This head focuses on the initial segments of named entities, particularly proper nouns and technical terms.",3.2470643381179656,23,Initial segments of acronyms and named entities
+11,1,"This head focuses on named entities, particularly people and titles, within contexts of familial or historical significance.",2.906959871468872,6,Named entities in historical and significant contexts
+1,7,"This head focuses on sports-related entities, particularly team names and associated concepts like championships and tournaments.",2.6401026196647632,-1,Unclustered
+0,9,"This head focuses on the beginning of text segments, indicating a transition or new context initiation.",2.494385731258568,2,Beginning-of-sequence and context initiation
+1,3,"This head focuses on the beginning of texts, often attending to introductory or contextualizing elements like titles or initial phrases.",2.294452195648936,2,Beginning-of-sequence and context initiation
+9,11,"This head focuses on punctuation and delimiters that segment or highlight named entities, quotes, and lists in text.",2.2864783604785055,5,Punctuation and delimiters in structured text
+9,2,"This head focuses on numerical quantities and rankings within contexts of achievements, goals, or historical records.",2.2492037572551378,-1,Unclustered
+0,0,This head focuses on statistical performance metrics in sports contexts and quoted expressions in narrative contexts.,2.227995462697875,-1,Unclustered
+2,6,"This head focuses on quotation marks and punctuation indicating direct speech or quoted text, emphasizing semantic boundaries and context shifts.",2.1011418335480765,28,Quoted text and semantic boundaries
+6,6,"This head focuses on sequences of named entities, particularly Polish names, and the end-of-sequence marker.",2.0917985038235525,27,Sequences of named entities and personal names
+5,3,"This head focuses on examples and explanations, attending to tokens indicating illustrative or explanatory content.",1.9987358562248863,-1,Unclustered
+0,2,"This head focuses on named entities, particularly geographic locations and cultural references, often within historical or descriptive contexts.",1.9501872471366946,21,Historical and cultural named entities and dates
+10,7,"This head focuses on named entities, particularly people and organizations, often in contexts of roles or associations.",1.9313175665902276,6,Named entities in historical and significant contexts
+5,0,"This head focuses on temporal expressions and numeric quantities, particularly dates and measurements.",1.8998643781993136,-1,Unclustered
+11,2,"This head focuses on named entities, particularly people and organizations, often in contexts of significant actions or events.",1.836259754990869,6,Named entities in historical and significant contexts
+0,10,"This head focuses on repeated tokens, especially delimiters and technical terms, indicating structural or thematic boundaries.",1.7652278686314997,0,Transitions and structural boundaries
+7,0,"This head focuses on comparative and ordinal expressions indicating sequence, ranking, or quantity relationships.",1.7575007123905642,20,Comparative and ordinal expressions
+1,2,"This head focuses on named entities, particularly personal names, within lists or sequences of names.",1.7564363966898244,27,Sequences of named entities and personal names
+10,3,This head focuses on temporal expressions and opening delimiters indicating the start of a new or emphasized segment.,1.645463494833402,-1,Unclustered
+9,5,"This head focuses on numerical expressions, particularly years, measurements, and scores, often in contexts of achievements or specifications.",1.6406494593304846,-1,Unclustered
+3,8,"This head focuses on causal and contrastive conjunctions indicating relationships between clauses, such as 'so' and 'however'.",1.6338568540765377,-1,Unclustered
+10,4,"This head focuses on numerical expressions and temporal markers, often attending to quantities and time-related terms.",1.6222791592130559,9,Temporal expressions and numerical quantities
+2,11,"This head focuses on named entities, particularly proper nouns and names, often in the context of lists or introductions.",1.6193848531849475,7,Semantic content of proper nouns and titles
+10,11,"This head focuses on action verbs related to setting records, filling roles, and temporal markers like years.",1.6159273849790363,14,Achievement-related action verbs and processes
+0,6,"This head focuses on temporal expressions, particularly years, and significant events or entities associated with those years.",1.5943175171940747,-1,Unclustered
+11,4,"This head focuses on temporal expressions and quantities, often in the context of historical or event-related narratives.",1.5482123240595809,8,Temporal expressions and historical dates
+8,4,"This head focuses on relative clauses introduced by 'which', indicating additional information about a preceding noun or noun phrase.",1.5452786460303651,16,Relative clauses and conditional statements
+7,10,"This head focuses on technical terms and proper nouns, particularly those related to scientific or esoteric concepts.",1.3680526487012619,17,Technical terms and scientific proper nouns
+0,4,"This head focuses on the semantic concept of equivalence or comparison, particularly where entities or concepts are equated.",1.3594144762845792,-1,Unclustered
+10,8,"This head focuses on temporal expressions and quoted speech, attending to times, dates, and quoted dialogue.",1.3462342148069408,12,Temporal expressions and named entities
+1,1,"This head focuses on punctuation and delimiters within quoted or bracketed expressions, often in technical or formal contexts.",1.2875695691810887,5,Punctuation and delimiters in structured text
+10,0,This head focuses on temporal expressions and significant historical dates within broader contexts.,1.2229573704686783,8,Temporal expressions and historical dates
+11,11,"This head focuses on tokens indicating transitions or separations, such as conjunctions, delimiters, and punctuation in complex or enumerative contexts.",1.1933997802966432,0,Transitions and structural boundaries
+6,9,"This head focuses on the semantic content of named entities, particularly proper nouns and titles within sentences.",1.1921635079704676,7,Semantic content of proper nouns and titles
+3,1,"This head focuses on quoted or bracketed terms, often indicating specific entities, concepts, or technical terms within a context.",1.174227797113049,28,Quoted text and semantic boundaries
+5,10,"This head focuses on legal and historical event references, particularly named entities and significant dates.",1.1704822311806093,21,Historical and cultural named entities and dates
+3,0,"This head focuses on named entities, particularly surnames of authors or researchers, indicating attribution or authorship in scientific contexts.",1.1612177758763955,15,Named entities and titles in professional contexts
+7,6,"This head focuses on numerical quantities and measurements, often in technical or comparative contexts.",1.1157331651223232,10,Technical numerical quantities and measurements
+11,3,"This head focuses on numerical quantities and temporal expressions indicating rankings, speeds, dates, or durations.",1.0779859155667935,13,Numerical quantities and measurement expressions
+10,1,"This head focuses on tokens that are part of incomplete or ambiguous semantic constructs, often involving technical or specialized terms.",1.0403805264816137,11,Introductions and definitions in formal contexts
+4,5,"This head focuses on semantic modifiers that specify conditions or identities, such as adjectives or nouns indicating pseudonyms or conditions.",1.035293613623032,-1,Unclustered
+2,3,"This head focuses on coordinating conjunctions indicating alternatives or choices, such as 'either' and 'neither'.",1.020662945523834,22,Alternatives and coordinating conjunctions
+5,9,"This head focuses on named entities and temporal expressions, often attending to the beginning or end of sentences.",0.9608261131182809,12,Temporal expressions and named entities
+2,7,"This head focuses on temporal expressions and section delimiters, indicating transitions or new sections in text.",0.9204581749138067,-1,Unclustered
+2,10,"This head focuses on numeric expressions and quantities, especially those involving measurements or comparisons.",0.9037616499420555,-1,Unclustered
+7,9,"This head focuses on tokens introducing relative clauses or conditional statements, indicating relationships or conditions.",0.8788313789555559,16,Relative clauses and conditional statements
+0,8,"This head focuses on technical terms related to engineering and physics, such as 'reactor', 'armor', and measurement units.",0.8263026565283319,17,Technical terms and scientific proper nouns
+6,8,This head focuses on numerical expressions and punctuation that structure quantitative information or technical specifications.,0.8009544485168447,-1,Unclustered
+4,2,"This head focuses on punctuation and delimiters that signal the end of clauses or sentences, often preceding explanations or conclusions.",0.7996792255359185,4,Punctuation and temporal expressions in sentences
+4,6,"This head focuses on conjunctions and coordinating phrases indicating alternatives or additions, such as 'or', 'and', and 'too'.",0.6992045590975604,22,Alternatives and coordinating conjunctions
+3,5,"This head focuses on instances of enumeration or differentiation, often marked by 'each' indicating unique or distinct elements.",0.6952785656330154,-1,Unclustered
+5,5,"This head focuses on punctuation and delimiters that separate clauses or phrases, indicating shifts in narrative or context.",0.6779415667475415,4,Punctuation and temporal expressions in sentences
+6,2,This head focuses on temporal expressions and their contextual significance within narratives or descriptions.,0.6494636515029435,-1,Unclustered
+11,7,"This head focuses on tokens indicating quantitative or comparative information, often related to achievements or performance metrics.",0.6451022396026496,-1,Unclustered
+4,8,This head focuses on punctuation and delimiters that indicate boundaries or transitions in quoted or bracketed text.,0.6081186154864656,5,Punctuation and delimiters in structured text
+10,10,"This head focuses on temporal expressions, particularly those indicating historical periods or dates in parentheses.",0.5686412855307333,12,Temporal expressions and named entities
+0,5,"This head focuses on the acronym 'EW', attending to its role as a technical term or named entity indicator.",0.5554824932354528,-1,Unclustered
+2,2,"This head focuses on the semantic role of proper nouns, particularly names and titles, within a sentence.",0.5382602981541388,7,Semantic content of proper nouns and titles
+1,6,"This head focuses on verbs indicating actions or processes, often related to prioritization, indemnification, or conducting activities.",0.5176765790823756,14,Achievement-related action verbs and processes
+2,8,"This head focuses on possessive constructions and causal actions, attending to possessive markers and verbs indicating causation or action initiation.",0.5148629268336486,26,Possessive constructions and causal actions
+8,8,"This head focuses on comparative and contrasting elements, particularly quantities, languages, and real versus fictional distinctions.",0.5014773841399652,18,Comparative and contrasting semantic elements
+1,0,"This head focuses on possessive constructions, attending to the possessive marker indicating ownership or association.",0.48727615178761086,26,Possessive constructions and causal actions
+3,10,"This head focuses on temporal expressions and punctuation indicating lists or series, often attending to the end of sentences.",0.4832203725063902,4,Punctuation and temporal expressions in sentences
+4,9,"This head focuses on birth dates, attending to the 'born' token and associated temporal expressions in biographical contexts.",0.4559768237826434,-1,Unclustered
+8,0,"This head focuses on enumerations and lists, particularly attending to conjunctions and punctuation that separate items.",0.4514903211533264,24,"Lists, sequences, and connecting punctuation"
+2,1,"This head focuses on historical and temporal references, particularly years and events within historical contexts.",0.4301288526904358,-1,Unclustered
+10,5,"This head focuses on temporal expressions and numerical quantities, often in contexts indicating duration, dates, or measurements.",0.3981721621743402,9,Temporal expressions and numerical quantities
+7,3,"This head focuses on temporal expressions and named entities, particularly years and times, indicating significant events or actions.",0.39709035970699946,-1,Unclustered
+5,7,"This head focuses on verbs indicating induction or aim, highlighting actions related to achievements or objectives.",0.36811153328692536,14,Achievement-related action verbs and processes
+6,10,"This head focuses on numerical quantities and measurements, particularly within technical or structured data contexts.",0.34925968014005043,10,Technical numerical quantities and measurements
+4,3,"This head focuses on the conclusion or end of significant events or processes, attending to terms indicating finality or completion.",0.27086916522902893,-1,Unclustered
+3,11,"This head focuses on tokens indicating the beginning of a retrospective or historical context, often marked by 'Former' or 'whole'.",0.2576004050756915,-1,Unclustered
+6,5,"This head focuses on temporal expressions and historical context indicators, often attending to dates or references to past events.",0.23499434118258902,-1,Unclustered
+1,9,"This head focuses on entities and concepts related to ancient religions, particularly deities and their cultural significance.",0.1738594521890594,-1,Unclustered
+6,0,"This head focuses on conjunctions and prepositions linking named entities or significant nouns, highlighting relationships and transitions.",0.1366297979103251,3,Conjunctions and prepositions indicating relationships
+7,11,"This head focuses on temporal expressions and sequences, particularly years and chronological order in historical or sports contexts.",0.11937363271356773,8,Temporal expressions and historical dates
+8,7,"This head focuses on numeric expressions and measurements, often within parentheses or alongside units of measurement.",0.08378099728955934,-1,Unclustered
+7,4,"This head focuses on semantic markers of emphasis or clarification, such as quotes, definitions, and expressions of certainty or completeness.",0.07629309253234658,-1,Unclustered
+9,4,"This head focuses on temporal expressions, particularly dates and their components, indicating chronological context or sequence.",0.07291771936282515,-1,Unclustered
+4,0,"This head focuses on the initiation or establishment of entities or concepts, often marked by nouns indicating creation or formation.",0.0540327073182061,-1,Unclustered
+4,10,"This head focuses on numerical sequences and named entities, particularly in contexts involving lists or comparisons.",0.04840340202841398,-1,Unclustered
+3,2,"This head focuses on comparative and descriptive constructs, particularly phrases indicating degree or extent, such as 'such' and 'so'.",0.02597726742735138,20,Comparative and ordinal expressions
+4,7,"This head focuses on numerical and measurement-related content, including quantities, dimensions, and technical specifications.",0.005983373745746714,-1,Unclustered
+8,3,This head focuses on numerical ranges and expressions indicating quantities or temporal spans.,-0.04701379961348625,-1,Unclustered
+11,0,This head focuses on temporal expressions and punctuation indicating the end of statements or clauses.,-0.14951904717050232,4,Punctuation and temporal expressions in sentences
+7,8,"This head focuses on temporal and decision-related terms, particularly deadlines and decisions, indicating urgency or pivotal moments.",-0.16850988932941413,19,Temporal and decision-related expressions
+9,7,This head focuses on numerical expressions and comparative or sequential indicators in contexts of measurement or ranking.,-0.17299645987058845,13,Numerical quantities and measurement expressions
+8,11,"This head focuses on named entities and temporal expressions, particularly within technical or formal contexts.",-0.18696770531647258,12,Temporal expressions and named entities
+8,9,This head focuses on conjunctions and transitional phrases indicating relationships or comparisons between ideas or entities.,-0.2101813365802321,3,Conjunctions and prepositions indicating relationships
+6,1,"This head focuses on temporal expressions and quantities, especially in contexts of comparisons or ranges.",-0.29807394270430776,9,Temporal expressions and numerical quantities
+0,7,"This head focuses on named entities and significant events, particularly those related to public profiles or ceremonial contexts.",-0.3227902603936813,6,Named entities in historical and significant contexts
+3,4,"This head focuses on temporal expressions and related historical or contextual references, such as dates and associated events or entities.",-0.3400859517078221,-1,Unclustered
+8,10,"This head focuses on comparative and contrasting semantic structures, often attending to terms indicating comparisons or distinctions.",-0.3617053298264536,18,Comparative and contrasting semantic elements
+6,7,"This head focuses on numerical expressions and their contextual significance, such as quantities, rankings, and temporal markers.",-0.3773156616151282,-1,Unclustered
+11,10,"This head focuses on tokens indicating the introduction or presence of information, such as 'Records', 'news', and temporal markers.",-0.3854547668308001,-1,Unclustered
+1,4,"This head focuses on measurement expressions, particularly those involving numerical ranges and units of measurement.",-0.3858714190695438,-1,Unclustered
+7,1,"This head focuses on named entities, particularly locations and people, often in legal or historical contexts.",-0.4271706226560908,6,Named entities in historical and significant contexts
+7,7,This head focuses on conjunctions and prepositions that introduce or connect related concepts or clauses.,-0.5103790980414973,3,Conjunctions and prepositions indicating relationships
+3,9,"This head focuses on causal or explanatory relationships, attending to words that indicate reasons, causes, or conditions.",-0.5201567637820236,1,Causal and explanatory conjunctions and connectors
+2,0,"This head focuses on numerical expressions and temporal references, often within technical or statistical contexts.",-0.5509152881435979,-1,Unclustered
+3,6,"This head focuses on temporal expressions, particularly years and time-related phrases, indicating chronological context or historical references.",-0.5780524377785642,-1,Unclustered
+6,4,"This head focuses on temporal expressions and historical dates, often attending to years and time-related terms.",-0.6771542465987715,-1,Unclustered
+11,8,"This head focuses on the beginning-of-sequence token, indicating the start of new or distinct content sections.",-0.6973890134424926,2,Beginning-of-sequence and context initiation
+5,4,This head focuses on conjunctions and prepositions indicating relationships or comparisons between entities or concepts.,-0.7321530770561326,3,Conjunctions and prepositions indicating relationships
+5,1,"This head focuses on numerical expressions and quantities, often within technical or measurement contexts.",-0.795600991208354,10,Technical numerical quantities and measurements
+4,1,This head focuses on ordinal indicators and comparative expressions marking sequences or exceptions.,-0.8177985771632321,20,Comparative and ordinal expressions
+3,3,This head focuses on temporal expressions indicating the timing or sequence of events.,-0.8439709988200627,-1,Unclustered
+4,4,"This head focuses on temporal expressions and comparative terms, attending to years and paired contrasting terms like 'former' and 'latter'.",-0.887696692858102,12,Temporal expressions and named entities
+5,6,"This head focuses on temporal expressions, particularly years and date ranges, indicating historical or chronological context.",-0.8995606420503391,-1,Unclustered
+5,8,"This head focuses on linking elements in lists or sequences, often attending to conjunctions or delimiters connecting related items.",-0.9072724882067874,24,"Lists, sequences, and connecting punctuation"
+11,9,"This head focuses on numerical expressions and quantities, particularly large numbers and financial figures.",-0.914367270208496,13,Numerical quantities and measurement expressions
+6,3,This head focuses on contrasting conjunctions and punctuation indicating shifts or alternatives in narrative or argument structure.,-0.9223332665129765,25,Contrastive conjunctions and transitional adverbs
+9,3,"This head focuses on comparative and quantitative expressions, often attending to numbers and modifiers indicating magnitude or degree.",-0.9536774934344222,20,Comparative and ordinal expressions
+9,6,"This head focuses on numerical quantities, especially large numbers and financial figures, within various contexts.",-0.9865565156000013,13,Numerical quantities and measurement expressions
+2,9,"This head focuses on temporal expressions, specifically years, as indicators of historical or chronological context.",-0.9921381731330617,-1,Unclustered
+1,5,"This head focuses on temporal expressions and related historical or event-based contexts, particularly years and associated entities or events.",-1.0866859564360487,-1,Unclustered
+5,11,"This head focuses on tokens indicating the start or definition of a concept, often marked by punctuation or introductory terms.",-1.1681491345792936,11,Introductions and definitions in formal contexts
+7,5,"This head focuses on familial relationships and roles, particularly the semantic connection of individuals to family members.",-1.2976929096094454,-1,Unclustered
+9,1,"This head focuses on temporal expressions, particularly dates and time-related terms, indicating chronological sequences or events.",-1.396810275162252,8,Temporal expressions and historical dates
+7,2,"This head focuses on technical terms and units of measurement, particularly within contexts involving specifications or descriptions of objects.",-1.4255614583704384,13,Numerical quantities and measurement expressions
+9,9,"This head focuses on numerical expressions and temporal references, often related to dates, quantities, or identifiers.",-1.5433720005221492,9,Temporal expressions and numerical quantities
+6,11,"This head focuses on causal or explanatory connectors indicating relationships, such as 'in turn', 'such', and 'as'.",-1.5677536180860394,1,Causal and explanatory conjunctions and connectors
+10,9,"This head focuses on causal and explanatory conjunctions indicating reasons or purposes, such as 'so as' and 'due to'.",-1.584957604187886,1,Causal and explanatory conjunctions and connectors
+4,11,"This head focuses on the initial letters of acronyms and abbreviations, often within named entities or technical terms.",-1.6121866814986623,23,Initial segments of acronyms and named entities
+3,7,"This head focuses on tokens that denote specific locations or measurements, often as part of a larger descriptive context.",-1.6232608776959754,-1,Unclustered
+2,5,This head focuses on transitional or contrastive adverbs and conjunctions indicating shifts or exceptions in context.,-1.6267865348746813,25,Contrastive conjunctions and transitional adverbs
+8,1,This head focuses on conjunctions and prepositions indicating relationships or transitions between clauses or concepts.,-1.878578808168612,3,Conjunctions and prepositions indicating relationships
+10,2,"This head focuses on temporal expressions and numerical quantities within contexts, often related to events or schedules.",-2.119341307218556,9,Temporal expressions and numerical quantities
+1,10,This head focuses on the initial tokens of sentences that introduce scholarly or formal discourse contexts.,-2.1442270136092008,11,Introductions and definitions in formal contexts
+2,4,"This head focuses on temporal expressions indicating simultaneous events, attending to 'same' in 'at the same time'.",-2.2017501527241676,-1,Unclustered
+8,5,"This head focuses on tokens introducing alternatives or conditions, such as 'either', 'or', and 'but'.",-2.3829123464624784,22,Alternatives and coordinating conjunctions
+9,10,"This head focuses on tokens indicating transitions or changes in state, such as replacements, approvals, and constructions.",-3.3818915406512007,-1,Unclustered
+8,6,"This head focuses on abstract concepts related to purposes, reasons, or roles, often following conjunctions like 'and' or 'as'.",-3.506582423880909,-1,Unclustered
+5,2,"This head focuses on temporal expressions indicating a point of change or transition, such as 'until' and 'according to'.",-3.9652327915227135,19,Temporal and decision-related expressions

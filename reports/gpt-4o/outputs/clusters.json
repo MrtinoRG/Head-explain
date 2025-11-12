@@ -1,0 +1,2140 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 8,
+      "canonical_label": "Temporal expressions and historical dates",
+      "n_members": 17,
+      "agreement": 0.9500062465667725,
+      "specificity": 0.8,
+      "coverage": 17,
+      "sample_heads": [
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 9,
+          "head": 8,
+          "explanation": "This head focuses on temporal expressions, particularly specific dates and years, within historical or significant event contexts.",
+          "sample_positives": [
+            "The signing of the Declaration of Independence on July 4, 1776, marked a pivotal moment in history.",
+            "On December 7, 1941, the attack on Pearl Harbor led the United States into World War II.",
+            "The moon landing on July 20, 1969, was a monumental achievement in space exploration."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring contentedly as the sun set.",
+            "She enjoys reading novels and sipping tea on rainy afternoons.",
+            "The recipe calls for two cups of flour and a teaspoon of salt."
+          ]
+        },
+        {
+          "layer": 10,
+          "head": 0,
+          "explanation": "This head focuses on temporal expressions and significant historical dates within broader contexts.",
+          "sample_positives": [
+            "The moon landing on July 20, 1969, marked a new era in space exploration.",
+            "The Berlin Wall fell on November 9, 1989, symbolizing the end of the Cold War.",
+            "On December 7, 1941, the attack on Pearl Harbor led the US into World War II."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "She loves reading novels and often spends her weekends immersed in fictional worlds.",
+            "The recipe calls for two cups of flour, one cup of sugar, and a pinch of salt."
+          ]
+        },
+        {
+          "layer": 9,
+          "head": 1,
+          "explanation": "This head focuses on temporal expressions, particularly dates and time-related terms, indicating chronological sequences or events.",
+          "sample_positives": [
+            "The conference will be held from March 15th to March 17th, 2022.",
+            "She was born on July 4th, 1990, and celebrated her birthday every year.",
+            "The project deadline is set for December 31st, with reviews in November."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring softly as it watched the birds.",
+            "He enjoys reading books about ancient history and philosophy.",
+            "The recipe calls for two cups of flour and a teaspoon of salt."
+          ]
+        },
+        {
+          "layer": 7,
+          "head": 11,
+          "explanation": "This head focuses on temporal expressions and sequences, particularly years and chronological order in historical or sports contexts.",
+          "sample_positives": [
+            "The team won championships in 2001, 2003, and 2005, marking a golden era in their history.",
+            "In 1990, 1991, and 1992, the company saw unprecedented growth in its market share.",
+            "The conference was held annually in 2015, 2016, and 2017, attracting global attention."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring softly as the sun set.",
+            "She enjoys reading novels and painting landscapes during her free time.",
+            "The quick brown fox jumps over the lazy dog, showcasing agility and speed."
+          ]
+        },
+        {
+          "layer": 11,
+          "head": 4,
+          "explanation": "This head focuses on temporal expressions and quantities, often in the context of historical or event-related narratives.",
+          "sample_positives": [
+            "The conference will be held on March 15th, 2024, with over 500 participants expected.",
+            "In 1969, the first manned moon landing occurred, marking a significant milestone in space exploration.",
+            "The festival takes place every year on the first weekend of September, attracting thousands of visitors."
+          ],
+          "sample_negatives": [
+            "She enjoys reading novels and painting landscapes in her free time.",
+            "The cat sat on the mat, purring contentedly as the sun set.",
+            "He expressed his gratitude with a heartfelt thank you and a warm smile."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 13,
+      "canonical_label": "Numerical quantities and measurement expressions",
+      "n_members": 14,
+      "agreement": 0.8977542519569397,
+      "specificity": 0.8,
+      "coverage": 14,
+      "sample_heads": [
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 11,
+          "head": 3,
+          "explanation": "This head focuses on numerical quantities and temporal expressions indicating rankings, speeds, dates, or durations.",
+          "sample_positives": [
+            "The car can accelerate from 0 to 60 mph in just 3.5 seconds.",
+            "In 2021, the company reported a 15% increase in revenue compared to the previous year.",
+            "The marathon lasted for 4 hours and 32 minutes, with the winner crossing the finish line first."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring contentedly as the sun set.",
+            "She loves reading novels and often spends her weekends immersed in fictional worlds.",
+            "The garden was full of blooming flowers, with bees buzzing around happily."
+          ]
+        },
+        {
+          "layer": 11,
+          "head": 9,
+          "explanation": "This head focuses on numerical expressions and quantities, particularly large numbers and financial figures.",
+          "sample_positives": [
+            "The company reported a profit of $1,200,000 last quarter.",
+            "He won the lottery and received a prize of $500,000.",
+            "The budget for the project is estimated at $2,500,000."
+          ],
+          "sample_negatives": [
+            "She enjoys reading novels and painting landscapes.",
+            "The cat sat on the mat, purring contentedly.",
+            "He traveled to Paris to explore the art museums."
+          ]
+        },
+        {
+          "layer": 9,
+          "head": 6,
+          "explanation": "This head focuses on numerical quantities, especially large numbers and financial figures, within various contexts.",
+          "sample_positives": [
+            "The company reported a profit of $2,500,000 last quarter.",
+            "The stadium can hold up to 80,000 spectators.",
+            "The budget for the project is estimated at $15,000,000."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading novels in her free time.",
+            "The weather today is sunny and warm."
+          ]
+        },
+        {
+          "layer": 7,
+          "head": 2,
+          "explanation": "This head focuses on technical terms and units of measurement, particularly within contexts involving specifications or descriptions of objects.",
+          "sample_positives": [
+            "The engine operates at 3000 RPM, providing a torque of 400 Nm.",
+            "The telescope has a focal length of 1200 mm and an aperture of 200 mm.",
+            "The processor runs at a clock speed of 3.5 GHz with a thermal design power of 65 W."
+          ],
+          "sample_negatives": [
+            "She enjoys reading novels and painting landscapes in her free time.",
+            "The cat sat on the mat, watching the birds outside the window.",
+            "He decided to take a walk in the park to clear his mind."
+          ]
+        },
+        {
+          "layer": 9,
+          "head": 7,
+          "explanation": "This head focuses on numerical expressions and comparative or sequential indicators in contexts of measurement or ranking.",
+          "sample_positives": [
+            "The team scored 5 goals in the first half, leading by 3.",
+            "Sales increased from 200 to 300 units in the last quarter.",
+            "She finished second in the marathon, just behind the winner."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, watching the birds outside.",
+            "He enjoys reading novels and writing poetry in his free time.",
+            "The weather was sunny and warm, perfect for a picnic."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "canonical_label": "Temporal expressions and numerical quantities",
+      "n_members": 8,
+      "agreement": 0.9561017751693726,
+      "specificity": 0.8,
+      "coverage": 8,
+      "sample_heads": [
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 10,
+          "head": 5,
+          "explanation": "This head focuses on temporal expressions and numerical quantities, often in contexts indicating duration, dates, or measurements.",
+          "sample_positives": [
+            "The project is expected to last until December 2025, with a budget of $2 million.",
+            "In 1999, the population of the city was approximately 1.5 million.",
+            "The experiment ran for 48 hours, yielding significant results."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring contentedly.",
+            "She enjoys reading novels and painting landscapes.",
+            "The weather today is sunny with a light breeze."
+          ]
+        },
+        {
+          "layer": 9,
+          "head": 9,
+          "explanation": "This head focuses on numerical expressions and temporal references, often related to dates, quantities, or identifiers.",
+          "sample_positives": [
+            "The conference will be held on March 15, 2024, at the downtown convention center.",
+            "The spacecraft traveled 384,400 kilometers to reach the Moon.",
+            "In 1999, the company reported a revenue of $2.5 billion."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring softly as the sun set.",
+            "She enjoys reading novels and painting landscapes in her free time.",
+            "The quick brown fox jumps over the lazy dog."
+          ]
+        },
+        {
+          "layer": 10,
+          "head": 2,
+          "explanation": "This head focuses on temporal expressions and numerical quantities within contexts, often related to events or schedules.",
+          "sample_positives": [
+            "The meeting is scheduled for 3 PM on March 5th, 2023.",
+            "In 2021, the company reported a 15% increase in revenue.",
+            "The train departs at 7:45 AM every weekday."
+          ],
+          "sample_negatives": [
+            "She loves reading books about ancient history.",
+            "The cat sat on the mat, purring softly.",
+            "A beautiful sunset painted the sky in hues of orange and pink."
+          ]
+        },
+        {
+          "layer": 6,
+          "head": 1,
+          "explanation": "This head focuses on temporal expressions and quantities, especially in contexts of comparisons or ranges.",
+          "sample_positives": [
+            "The project will run from 2021 to 2023, with significant milestones each year.",
+            "The temperature ranges between 20 and 25 degrees Celsius during the summer.",
+            "The conference is scheduled for March 15th to 17th, featuring various keynote speakers."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, looking out the window.",
+            "She enjoys reading novels and watching movies in her free time.",
+            "The garden was full of blooming flowers and buzzing bees."
+          ]
+        },
+        {
+          "layer": 10,
+          "head": 4,
+          "explanation": "This head focuses on numerical expressions and temporal markers, often attending to quantities and time-related terms.",
+          "sample_positives": [
+            "The conference will be held on March 15th, 2024, at 10:00 AM.",
+            "The recipe requires 200 grams of flour and 100 grams of sugar.",
+            "The project deadline is set for two weeks from now, on the 30th."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, looking out the window.",
+            "She enjoys reading novels and painting landscapes in her free time.",
+            "The weather today is sunny with a slight breeze."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "canonical_label": "Temporal expressions and named entities",
+      "n_members": 7,
+      "agreement": 0.9096300005912781,
+      "specificity": 0.8,
+      "coverage": 7,
+      "sample_heads": [
+        [
+          10,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 10,
+          "head": 10,
+          "explanation": "This head focuses on temporal expressions, particularly those indicating historical periods or dates in parentheses.",
+          "sample_positives": [
+            "The Renaissance (c. 1300\u20131600 AD) marked a period of cultural rebirth in Europe.",
+            "The Industrial Revolution (c. 1760\u20131840) transformed manufacturing processes.",
+            "The Jurassic period (c. 201.3\u2013145 million years ago) was known for its dinosaurs."
+          ],
+          "sample_negatives": [
+            "The Renaissance was a period of cultural rebirth in Europe.",
+            "Dinosaurs roamed the Earth millions of years ago.",
+            "The Industrial Revolution transformed manufacturing processes."
+          ]
+        },
+        {
+          "layer": 8,
+          "head": 11,
+          "explanation": "This head focuses on named entities and temporal expressions, particularly within technical or formal contexts.",
+          "sample_positives": [
+            "The conference will be held at the United Nations Headquarters on March 15, 2024.",
+            "NASA's Artemis program aims to land the first woman on the Moon by 2025.",
+            "The World Health Organization (WHO) declared a global health emergency on January 30, 2020."
+          ],
+          "sample_negatives": [
+            "She enjoys reading books and going for long walks in the park.",
+            "The cat sat on the mat, looking out the window at the birds.",
+            "He cooked a delicious meal using fresh ingredients from the market."
+          ]
+        },
+        {
+          "layer": 10,
+          "head": 8,
+          "explanation": "This head focuses on temporal expressions and quoted speech, attending to times, dates, and quoted dialogue.",
+          "sample_positives": [
+            "The meeting is scheduled for 3 PM on March 15th, and everyone must attend.",
+            "He said, 'I will be there by noon,' and then left the room.",
+            "At 10:30 AM, the alarm went off, startling everyone in the office."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, looking out the window at the birds.",
+            "She enjoys reading books about history and science in her free time.",
+            "The garden was full of blooming flowers and buzzing bees."
+          ]
+        },
+        {
+          "layer": 5,
+          "head": 9,
+          "explanation": "This head focuses on named entities and temporal expressions, often attending to the beginning or end of sentences.",
+          "sample_positives": [
+            "In 2023, NASA plans to launch a new satellite.",
+            "Albert Einstein was born in 1879 and revolutionized physics.",
+            "The concert will be held in New York City next month."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading books in her free time.",
+            "The weather is nice today."
+          ]
+        },
+        {
+          "layer": 4,
+          "head": 4,
+          "explanation": "This head focuses on temporal expressions and comparative terms, attending to years and paired contrasting terms like 'former' and 'latter'.",
+          "sample_positives": [
+            "The 1990s were a transformative decade, with 1995 marking a significant shift in technology.",
+            "The former CEO was known for his innovation, while the latter focused on sustainability.",
+            "In 2020, the company saw unprecedented growth, unlike the previous years."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "She loves reading novels, especially those with intricate plots and deep character development.",
+            "The recipe calls for two cups of flour, a pinch of salt, and a tablespoon of sugar."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "canonical_label": "Beginning-of-sequence and context initiation",
+      "n_members": 6,
+      "agreement": 0.9241349101066589,
+      "specificity": 0.75,
+      "coverage": 6,
+      "sample_heads": [
+        [
+          11,
+          8
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 11,
+          "head": 8,
+          "explanation": "This head focuses on the beginning-of-sequence token, indicating the start of new or distinct content sections.",
+          "sample_positives": [
+            "<|endoftext|> The quick brown fox jumps over the lazy dog.",
+            "<|endoftext|> In 2023, the global economy faced unprecedented challenges.",
+            "<|endoftext|> Once upon a time, in a land far away, there lived a dragon."
+          ],
+          "sample_negatives": [
+            "The quick brown fox jumps over the lazy dog.",
+            "In 2023, the global economy faced unprecedented challenges.",
+            "Once upon a time, in a land far away, there lived a dragon."
+          ]
+        },
+        {
+          "layer": 1,
+          "head": 3,
+          "explanation": "This head focuses on the beginning of texts, often attending to introductory or contextualizing elements like titles or initial phrases.",
+          "sample_positives": [
+            "<|endoftext|>Introduction: The study of ancient artifacts reveals much about past civilizations.",
+            "<|endoftext|>Once upon a time, in a land far away, there was a small village.",
+            "<|endoftext|>Chapter 1: The mysterious island was shrouded in fog, hiding its secrets."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "In the middle of the forest, a lone wolf howled at the moon.",
+            "She picked up the book and began to read, losing herself in the story."
+          ]
+        },
+        {
+          "layer": 0,
+          "head": 11,
+          "explanation": "This head focuses on the beginning of text segments, indicating new topics or contexts.",
+          "sample_positives": [
+            "<|endoftext|> The history of computing began long before modern computers.",
+            "<|endoftext|> In 2023, climate change remains a pressing global issue.",
+            "<|endoftext|> Shakespeare's influence on English literature is profound."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "In the middle of the night, the phone rang.",
+            "She loves reading books about history."
+          ]
+        },
+        {
+          "layer": 0,
+          "head": 9,
+          "explanation": "This head focuses on the beginning of text segments, indicating a transition or new context initiation.",
+          "sample_positives": [
+            "<|endoftext|>The quick brown fox jumps over the lazy dog.",
+            "<|endoftext|>In 2023, technological advancements have accelerated.",
+            "<|endoftext|>Once upon a time, in a land far away, there was a kingdom."
+          ],
+          "sample_negatives": [
+            "The quick brown fox jumps over the lazy dog.",
+            "In 2023, technological advancements have accelerated.",
+            "Once upon a time, in a land far away, there was a kingdom."
+          ]
+        },
+        {
+          "layer": 1,
+          "head": 8,
+          "explanation": "This head focuses on the beginning-of-sequence token, indicating the start of new semantic content or context.",
+          "sample_positives": [
+            "<|endoftext|> The quick brown fox jumps over the lazy dog.",
+            "<|endoftext|> In 2023, technological advancements have reshaped industries worldwide.",
+            "<|endoftext|> Once upon a time, in a land far away, there lived a wise old king."
+          ],
+          "sample_negatives": [
+            "The quick brown fox jumps over the lazy dog.",
+            "In 2023, technological advancements have reshaped industries worldwide.",
+            "Once upon a time, in a land far away, there lived a wise old king."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "canonical_label": "Conjunctions and prepositions indicating relationships",
+      "n_members": 6,
+      "agreement": 0.9502474665641785,
+      "specificity": 0.8,
+      "coverage": 6,
+      "sample_heads": [
+        [
+          8,
+          1
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 8,
+          "head": 1,
+          "explanation": "This head focuses on conjunctions and prepositions indicating relationships or transitions between clauses or concepts.",
+          "sample_positives": [
+            "The project was completed on time, and the results were impressive.",
+            "She traveled from Paris to London, under the guidance of her mentor.",
+            "The book covers various topics, including history and science."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He enjoys reading novels.",
+            "The sun sets in the west."
+          ]
+        },
+        {
+          "layer": 7,
+          "head": 7,
+          "explanation": "This head focuses on conjunctions and prepositions that introduce or connect related concepts or clauses.",
+          "sample_positives": [
+            "The project was completed on time and within budget, which pleased the stakeholders.",
+            "She enjoys reading novels and writing poetry in her free time.",
+            "The recipe calls for flour, sugar, and eggs, which are mixed together."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He ran quickly to catch the bus.",
+            "The sun sets in the west."
+          ]
+        },
+        {
+          "layer": 6,
+          "head": 0,
+          "explanation": "This head focuses on conjunctions and prepositions linking named entities or significant nouns, highlighting relationships and transitions.",
+          "sample_positives": [
+            "The collaboration between NASA and SpaceX resulted in groundbreaking achievements.",
+            "After the meeting, John and Sarah went to the cafe.",
+            "The merger of Google and Alphabet was a strategic move."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading books in her free time.",
+            "The weather today is sunny and warm."
+          ]
+        },
+        {
+          "layer": 8,
+          "head": 9,
+          "explanation": "This head focuses on conjunctions and transitional phrases indicating relationships or comparisons between ideas or entities.",
+          "sample_positives": [
+            "The project was challenging, but the team managed to complete it on time.",
+            "She prefers tea over coffee, although both are available.",
+            "Despite the rain, the event was a success."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He enjoys reading books.",
+            "The sun is shining brightly today."
+          ]
+        },
+        {
+          "layer": 5,
+          "head": 4,
+          "explanation": "This head focuses on conjunctions and prepositions indicating relationships or comparisons between entities or concepts.",
+          "sample_positives": [
+            "The project was successful because of the team's dedication and hard work.",
+            "Despite the rain, the event continued as planned with great enthusiasm.",
+            "She excelled in her studies, unlike her peers who struggled with the material."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He enjoys reading books about history.",
+            "The sun sets in the west."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "canonical_label": "Punctuation and temporal expressions in sentences",
+      "n_members": 5,
+      "agreement": 0.9436237215995789,
+      "specificity": 0.6666666666666666,
+      "coverage": 5,
+      "sample_heads": [
+        [
+          11,
+          0
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 11,
+          "head": 0,
+          "explanation": "This head focuses on temporal expressions and punctuation indicating the end of statements or clauses.",
+          "sample_positives": [
+            "The meeting will conclude at 3 PM sharp.",
+            "He finished his homework just before midnight.",
+            "The deadline is approaching fast, only two days left."
+          ],
+          "sample_negatives": [
+            "She enjoys reading books about history.",
+            "The cat sat on the mat.",
+            "He likes to play soccer on weekends."
+          ]
+        },
+        {
+          "layer": 5,
+          "head": 5,
+          "explanation": "This head focuses on punctuation and delimiters that separate clauses or phrases, indicating shifts in narrative or context.",
+          "sample_positives": [
+            "The project was a success, and the team celebrated with a party.",
+            "He said, 'I'll be there soon,' and left the office.",
+            "After the meeting, she went to the gym, then had dinner with friends."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading books.",
+            "He walked to the store."
+          ]
+        },
+        {
+          "layer": 8,
+          "head": 2,
+          "explanation": "This head focuses on punctuation and delimiters that signal the end of clauses or sentences, indicating structural boundaries.",
+          "sample_positives": [
+            "The meeting was adjourned; everyone left the room.",
+            "She said, 'I'll be there soon.'",
+            "After the storm, the sky cleared, and the sun shone brightly."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat",
+            "He went to the store to buy milk and bread",
+            "Running fast, she reached the finish line"
+          ]
+        },
+        {
+          "layer": 4,
+          "head": 2,
+          "explanation": "This head focuses on punctuation and delimiters that signal the end of clauses or sentences, often preceding explanations or conclusions.",
+          "sample_positives": [
+            "The experiment failed; however, the results were insightful.",
+            "He was late: the traffic was terrible.",
+            "She said, \"I'll be there soon.\""
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He enjoys reading books.",
+            "They went to the park yesterday."
+          ]
+        },
+        {
+          "layer": 3,
+          "head": 10,
+          "explanation": "This head focuses on temporal expressions and punctuation indicating lists or series, often attending to the end of sentences.",
+          "sample_positives": [
+            "The 1980s and 1990s were marked by rapid technological advancements, including the rise of personal computers, mobile phones, and the internet.",
+            "In the 1920s, jazz music flourished, and artists like Louis Armstrong and Duke Ellington became household names.",
+            "During the 1960s, social movements such as civil rights and feminism gained momentum, reshaping societal norms."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, looking out the window at the birds.",
+            "She enjoys reading novels and often spends her weekends at the library.",
+            "The quick brown fox jumps over the lazy dog, a classic typing exercise."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "canonical_label": "Named entities in historical and significant contexts",
+      "n_members": 5,
+      "agreement": 0.9522911310195923,
+      "specificity": 0.7142857142857143,
+      "coverage": 5,
+      "sample_heads": [
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 10,
+          "head": 7,
+          "explanation": "This head focuses on named entities, particularly people and organizations, often in contexts of roles or associations.",
+          "sample_positives": [
+            "Elon Musk, the CEO of SpaceX, announced a new mission to Mars.",
+            "The Beatles, a legendary band, revolutionized music in the 1960s.",
+            "Marie Curie, a pioneer in radioactivity research, won two Nobel Prizes."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight.",
+            "A gentle breeze rustled the leaves in the quiet forest.",
+            "The recipe calls for two cups of flour and a teaspoon of salt."
+          ]
+        },
+        {
+          "layer": 11,
+          "head": 1,
+          "explanation": "This head focuses on named entities, particularly people and titles, within contexts of familial or historical significance.",
+          "sample_positives": [
+            "Queen Elizabeth II was born on April 21, 1926, and ascended to the throne in 1952.",
+            "Albert Einstein developed the theory of relativity, revolutionizing physics in the early 20th century.",
+            "In 1969, Neil Armstrong became the first human to set foot on the moon during the Apollo 11 mission."
+          ],
+          "sample_negatives": [
+            "The weather today is sunny with a slight chance of rain in the afternoon.",
+            "The quick brown fox jumps over the lazy dog, showcasing every letter of the alphabet.",
+            "Cooking pasta requires boiling water, adding salt, and stirring occasionally until al dente."
+          ]
+        },
+        {
+          "layer": 7,
+          "head": 1,
+          "explanation": "This head focuses on named entities, particularly locations and people, often in legal or historical contexts.",
+          "sample_positives": [
+            "The treaty was signed in Geneva, marking a pivotal moment in international relations.",
+            "Albert Einstein's theories revolutionized the understanding of physics in the 20th century.",
+            "The court ruled in favor of the plaintiff, setting a precedent in New York state law."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "Baking a cake requires flour, sugar, eggs, and butter, mixed thoroughly before baking.",
+            "The weather forecast predicts rain and thunderstorms throughout the weekend."
+          ]
+        },
+        {
+          "layer": 11,
+          "head": 2,
+          "explanation": "This head focuses on named entities, particularly people and organizations, often in contexts of significant actions or events.",
+          "sample_positives": [
+            "After the CEO's resignation, the company's stock prices plummeted.",
+            "Einstein's theory of relativity revolutionized modern physics.",
+            "The United Nations held an emergency meeting to address the crisis."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "It was a sunny day with clear skies.",
+            "She enjoys reading books in her free time."
+          ]
+        },
+        {
+          "layer": 0,
+          "head": 7,
+          "explanation": "This head focuses on named entities and significant events, particularly those related to public profiles or ceremonial contexts.",
+          "sample_positives": [
+            "The Nobel Prize ceremony was attended by numerous dignitaries, including the renowned physicist Dr. Jane Smith.",
+            "In 2020, the New York Times published an in-depth article about the mysterious disappearance of Amelia Earhart.",
+            "The inauguration of President John F. Kennedy was a pivotal moment in American history, marked by his famous speech."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "He quickly ran to the store to buy some milk before it closed for the night.",
+            "The weather today is sunny with a slight chance of rain in the afternoon."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "canonical_label": "Semantic content of proper nouns and titles",
+      "n_members": 4,
+      "agreement": 0.9466291069984436,
+      "specificity": 0.7142857142857143,
+      "coverage": 4,
+      "sample_heads": [
+        [
+          6,
+          9
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 6,
+          "head": 9,
+          "explanation": "This head focuses on the semantic content of named entities, particularly proper nouns and titles within sentences.",
+          "sample_positives": [
+            "In 2020, Elon Musk announced the launch of SpaceX's new rocket.",
+            "The novel 'Pride and Prejudice' by Jane Austen is a classic.",
+            "Barack Obama served as the 44th President of the United States."
+          ],
+          "sample_negatives": [
+            "The weather today is sunny with a chance of rain.",
+            "She enjoys reading books and listening to music.",
+            "The cat sat on the mat and purred contentedly."
+          ]
+        },
+        {
+          "layer": 11,
+          "head": 6,
+          "explanation": "This head focuses on the semantic content of proper nouns, particularly names of people, attending to their components.",
+          "sample_positives": [
+            "The famous scientist Albert Einstein revolutionized physics with his theory of relativity.",
+            "In the novel, the protagonist Elizabeth Bennet navigates societal expectations and personal growth.",
+            "The artist Vincent van Gogh is known for his expressive use of color and bold brushwork."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "A gentle breeze rustled the leaves, creating a soothing sound in the quiet park.",
+            "The recipe calls for two cups of flour, one cup of sugar, and a pinch of salt."
+          ]
+        },
+        {
+          "layer": 2,
+          "head": 2,
+          "explanation": "This head focuses on the semantic role of proper nouns, particularly names and titles, within a sentence.",
+          "sample_positives": [
+            "The famous artist Picasso was known for his unique style.",
+            "Dr. Smith will be presenting at the conference tomorrow.",
+            "President Lincoln delivered the Gettysburg Address in 1863."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "It was a sunny day in the park.",
+            "She quickly finished her homework."
+          ]
+        },
+        {
+          "layer": 2,
+          "head": 11,
+          "explanation": "This head focuses on named entities, particularly proper nouns and names, often in the context of lists or introductions.",
+          "sample_positives": [
+            "The conference featured speakers like Elon Musk, Jeff Bezos, and Sundar Pichai.",
+            "Famous artists such as Leonardo da Vinci, Vincent van Gogh, and Pablo Picasso were discussed.",
+            "The novel includes characters like Elizabeth Bennet, Mr. Darcy, and Lady Catherine."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight.",
+            "She quickly finished her homework before heading out to play.",
+            "The weather was sunny and warm, perfect for a day at the beach."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 20,
+      "canonical_label": "Comparative and ordinal expressions",
+      "n_members": 4,
+      "agreement": 0.9174155592918396,
+      "specificity": 0.75,
+      "coverage": 4,
+      "sample_heads": [
+        [
+          9,
+          3
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 9,
+          "head": 3,
+          "explanation": "This head focuses on comparative and quantitative expressions, often attending to numbers and modifiers indicating magnitude or degree.",
+          "sample_positives": [
+            "The car can accelerate from 0 to 60 mph in just 3.5 seconds, making it one of the fastest in its class.",
+            "The new smartphone model is significantly lighter and more powerful than its predecessor, with a battery life of up to 48 hours.",
+            "The novel explores themes of love and betrayal more deeply than the author's previous works, offering a richer narrative experience."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring contentedly as the sun streamed through the window.",
+            "She enjoys reading novels, painting landscapes, and hiking in the mountains during her free time.",
+            "The meeting was scheduled for next Tuesday, and the agenda will be sent out by the end of the week."
+          ]
+        },
+        {
+          "layer": 7,
+          "head": 0,
+          "explanation": "This head focuses on comparative and ordinal expressions indicating sequence, ranking, or quantity relationships.",
+          "sample_positives": [
+            "The second book in the series was more thrilling than the first.",
+            "She ranked third in the competition, just behind the runner-up.",
+            "The team scored 5 goals in the first half and 3 in the second."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring softly.",
+            "He enjoys reading novels and watching movies during his free time.",
+            "The weather was sunny and warm, perfect for a picnic."
+          ]
+        },
+        {
+          "layer": 4,
+          "head": 1,
+          "explanation": "This head focuses on ordinal indicators and comparative expressions marking sequences or exceptions.",
+          "sample_positives": [
+            "It was the fourth consecutive time she won the championship.",
+            "Despite the odds, he was the first to finish the race.",
+            "Everyone was present except for the third speaker who was absent."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading books in the evening.",
+            "The weather was sunny and warm."
+          ]
+        },
+        {
+          "layer": 3,
+          "head": 2,
+          "explanation": "This head focuses on comparative and descriptive constructs, particularly phrases indicating degree or extent, such as 'such' and 'so'.",
+          "sample_positives": [
+            "The cake was so delicious that everyone wanted a second piece.",
+            "She has such a remarkable talent for painting.",
+            "The weather was so cold that we decided to stay indoors."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He went to the store to buy some milk.",
+            "The book was on the table."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 11,
+      "canonical_label": "Introductions and definitions in formal contexts",
+      "n_members": 3,
+      "agreement": 0.9217949509620667,
+      "specificity": 0.6666666666666666,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          10,
+          1
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 10,
+          "head": 1,
+          "explanation": "This head focuses on tokens that are part of incomplete or ambiguous semantic constructs, often involving technical or specialized terms.",
+          "sample_positives": [
+            "The algorithm's output was unexpected, leading to a <|unk|> result.",
+            "According to the theory, the <|endoftext|> phenomenon remains unexplained.",
+            "The experiment's outcome was <|unk|>, requiring further analysis."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading books in her free time.",
+            "The sun sets in the west."
+          ]
+        },
+        {
+          "layer": 1,
+          "head": 10,
+          "explanation": "This head focuses on the initial tokens of sentences that introduce scholarly or formal discourse contexts.",
+          "sample_positives": [
+            "According to recent studies, climate change impacts are accelerating.",
+            "Scholars argue that the Renaissance was a pivotal cultural movement.",
+            "Contemporary analyses suggest a shift in economic paradigms."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "I went to the store yesterday.",
+            "She loves playing the piano."
+          ]
+        },
+        {
+          "layer": 5,
+          "head": 11,
+          "explanation": "This head focuses on tokens indicating the start or definition of a concept, often marked by punctuation or introductory terms.",
+          "sample_positives": [
+            "The term 'quantum mechanics' refers to the branch of physics dealing with atomic and subatomic systems.",
+            "In the movie Inception (2010), the concept of dreams within dreams is explored.",
+            "The book '1984' by George Orwell is a dystopian novel about totalitarianism."
+          ],
+          "sample_negatives": [
+            "She walked to the store and bought some groceries.",
+            "The weather today is sunny with a slight breeze.",
+            "He enjoys playing soccer on weekends with his friends."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "canonical_label": "Punctuation and delimiters in structured text",
+      "n_members": 3,
+      "agreement": 0.9471774101257324,
+      "specificity": 0.6666666666666666,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          9,
+          11
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 9,
+          "head": 11,
+          "explanation": "This head focuses on punctuation and delimiters that segment or highlight named entities, quotes, and lists in text.",
+          "sample_positives": [
+            "The CEO said, 'Our profits have doubled,' during the meeting.",
+            "In the list: apples, oranges, and bananas, each fruit was fresh.",
+            "The book titled 'The Great Adventure' was a bestseller."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat and looked at the moon.",
+            "He walked to the store to buy groceries for dinner.",
+            "The weather today is sunny with a chance of rain in the evening."
+          ]
+        },
+        {
+          "layer": 4,
+          "head": 8,
+          "explanation": "This head focuses on punctuation and delimiters that indicate boundaries or transitions in quoted or bracketed text.",
+          "sample_positives": [
+            "The report stated, \"We must act now; the consequences are dire.\"",
+            "In the book 'The Great Gatsby', the character Jay Gatsby is enigmatic.",
+            "The formula (a + b)^2 = a^2 + 2ab + b^2 is fundamental in algebra."
+          ],
+          "sample_negatives": [
+            "The sun rises in the east and sets in the west.",
+            "She enjoys reading novels and watching movies during her free time.",
+            "The cat sat on the mat, purring contentedly."
+          ]
+        },
+        {
+          "layer": 1,
+          "head": 1,
+          "explanation": "This head focuses on punctuation and delimiters within quoted or bracketed expressions, often in technical or formal contexts.",
+          "sample_positives": [
+            "The report stated, \"The findings were inconclusive,\" which led to further investigation.",
+            "In the equation f(x) = x^2 + 3x - 4, the variable x represents an unknown quantity.",
+            "During the meeting, Mr. Smith said, 'We need to address this issue urgently.'"
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat and looked out the window.",
+            "She enjoys reading novels and often visits the library.",
+            "The sun sets in the west, casting a warm glow over the landscape."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "canonical_label": "Causal and explanatory conjunctions and connectors",
+      "n_members": 3,
+      "agreement": 0.9520882964134216,
+      "specificity": 0.6666666666666666,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          10,
+          9
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 10,
+          "head": 9,
+          "explanation": "This head focuses on causal and explanatory conjunctions indicating reasons or purposes, such as 'so as' and 'due to'.",
+          "sample_positives": [
+            "The project was delayed so as not to compromise quality.",
+            "The event was canceled due to unforeseen circumstances.",
+            "He studied hard so as to pass the exam."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading books in her free time.",
+            "The weather is nice today."
+          ]
+        },
+        {
+          "layer": 6,
+          "head": 11,
+          "explanation": "This head focuses on causal or explanatory connectors indicating relationships, such as 'in turn', 'such', and 'as'.",
+          "sample_positives": [
+            "The project was delayed, therefore the deadline was extended.",
+            "She was promoted because of her hard work and dedication.",
+            "The weather was cold, hence the need for warm clothing."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He enjoys reading books in his free time.",
+            "The sun rises in the east."
+          ]
+        },
+        {
+          "layer": 3,
+          "head": 9,
+          "explanation": "This head focuses on causal or explanatory relationships, attending to words that indicate reasons, causes, or conditions.",
+          "sample_positives": [
+            "The project was delayed because the materials arrived late.",
+            "She succeeded due to her relentless determination and hard work.",
+            "If it rains, the event will be postponed to next week."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He enjoys reading books on sunny afternoons.",
+            "The flowers in the garden are blooming beautifully."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "canonical_label": "Achievement-related action verbs and processes",
+      "n_members": 3,
+      "agreement": 0.9332549571990967,
+      "specificity": 0.8,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          10,
+          11
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 10,
+          "head": 11,
+          "explanation": "This head focuses on action verbs related to setting records, filling roles, and temporal markers like years.",
+          "sample_positives": [
+            "She broke the world record in 2021, setting a new standard for athletes everywhere.",
+            "The governor will appoint a new official to fill the vacant position by next month.",
+            "In 1999, the company launched its most successful product, revolutionizing the industry."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring contentedly in the afternoon sun.",
+            "He enjoys reading novels and watching movies during his free time.",
+            "The flowers in the garden bloomed beautifully, adding color to the landscape."
+          ]
+        },
+        {
+          "layer": 5,
+          "head": 7,
+          "explanation": "This head focuses on verbs indicating induction or aim, highlighting actions related to achievements or objectives.",
+          "sample_positives": [
+            "She was nominated for the award, aiming to inspire future generations.",
+            "The committee inducted him into the prestigious society last year.",
+            "Their goal was to establish a new standard in the industry."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring contentedly.",
+            "He enjoys reading books about ancient history.",
+            "The weather today is sunny with a chance of rain."
+          ]
+        },
+        {
+          "layer": 1,
+          "head": 6,
+          "explanation": "This head focuses on verbs indicating actions or processes, often related to prioritization, indemnification, or conducting activities.",
+          "sample_positives": [
+            "The committee decided to prioritize the budget for the upcoming fiscal year.",
+            "The insurance company indemnified the policyholder after the accident.",
+            "The navy conducted a series of exercises in the Pacific Ocean."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading books on a rainy day.",
+            "The weather was sunny and warm."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 15,
+      "canonical_label": "Named entities and titles in professional contexts",
+      "n_members": 3,
+      "agreement": 0.9210367202758789,
+      "specificity": 0.7142857142857143,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 9,
+          "head": 0,
+          "explanation": "This head focuses on named entities and specific awards or accolades, highlighting their significance in context.",
+          "sample_positives": [
+            "In 2021, the Nobel Prize in Literature was awarded to Abdulrazak Gurnah for his uncompromising work.",
+            "The Grammy for Best New Artist was given to Olivia Rodrigo, marking a significant milestone in her career.",
+            "At the Oscars, the Best Picture award went to 'Nomadland', directed by Chlo\u00e9 Zhao."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, looking out the window at the birds.",
+            "She enjoys reading books and sipping tea on rainy afternoons.",
+            "The weather today is sunny with a slight breeze, perfect for a walk."
+          ]
+        },
+        {
+          "layer": 10,
+          "head": 6,
+          "explanation": "This head focuses on titles and roles of individuals, particularly in political or organizational contexts.",
+          "sample_positives": [
+            "The Nobel Prize-winning physicist Richard Feynman was known for his work in quantum mechanics.",
+            "Former President Barack Obama delivered a keynote speech at the climate summit.",
+            "CEO of Tesla, Elon Musk, announced the new electric vehicle model."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "The recipe calls for two cups of flour, one cup of sugar, and a pinch of salt.",
+            "A beautiful sunset painted the sky with hues of orange and pink."
+          ]
+        },
+        {
+          "layer": 3,
+          "head": 0,
+          "explanation": "This head focuses on named entities, particularly surnames of authors or researchers, indicating attribution or authorship in scientific contexts.",
+          "sample_positives": [
+            "The study was conducted by Smith and Johnson, who found significant results.",
+            "In 2020, Brown and Lee published their groundbreaking research on climate change.",
+            "According to the findings of Garcia and Patel, the hypothesis was confirmed."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, looking out the window.",
+            "She enjoyed reading novels and often visited the library.",
+            "The sun set over the horizon, painting the sky in hues of orange and pink."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "canonical_label": "Technical numerical quantities and measurements",
+      "n_members": 3,
+      "agreement": 0.9832836985588074,
+      "specificity": 0.8,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 5,
+          "head": 1,
+          "explanation": "This head focuses on numerical expressions and quantities, often within technical or measurement contexts.",
+          "sample_positives": [
+            "The rocket reached a speed of 7,500 km/h during its ascent.",
+            "The recipe requires 250 grams of flour and 100 grams of sugar.",
+            "The building stands 150 meters tall, with 30 floors."
+          ],
+          "sample_negatives": [
+            "She enjoys reading novels and watching movies in her free time.",
+            "The cat sat on the mat, purring softly.",
+            "The meeting was scheduled for next Tuesday at the usual time."
+          ]
+        },
+        {
+          "layer": 7,
+          "head": 6,
+          "explanation": "This head focuses on numerical quantities and measurements, often in technical or comparative contexts.",
+          "sample_positives": [
+            "The car accelerates from 0 to 60 mph in just 3.5 seconds.",
+            "The building stands 150 meters tall, making it the tallest in the city.",
+            "The recipe calls for 200 grams of flour and 100 grams of sugar."
+          ],
+          "sample_negatives": [
+            "She enjoys reading novels and watching movies in her free time.",
+            "The cat sat on the mat, purring contentedly.",
+            "He was thrilled to receive a promotion at work."
+          ]
+        },
+        {
+          "layer": 6,
+          "head": 10,
+          "explanation": "This head focuses on numerical quantities and measurements, particularly within technical or structured data contexts.",
+          "sample_positives": [
+            "The engine produces 250 horsepower (186 kW) and has a torque of 320 Nm.",
+            "The building is 150 meters tall and covers an area of 20,000 square meters.",
+            "The spacecraft traveled at a speed of 27,000 km/h during its mission."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "She felt a deep sense of satisfaction after completing the challenging puzzle.",
+            "The novel explores themes of love, betrayal, and redemption in a small town."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 22,
+      "canonical_label": "Alternatives and coordinating conjunctions",
+      "n_members": 3,
+      "agreement": 0.9367440342903137,
+      "specificity": 0.75,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          8,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 8,
+          "head": 5,
+          "explanation": "This head focuses on tokens introducing alternatives or conditions, such as 'either', 'or', and 'but'.",
+          "sample_positives": [
+            "The decision was to either accept the offer or decline it.",
+            "You can choose to study hard, or you might fail the exam.",
+            "He wanted to go to the party, but he had too much work."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She loves reading books in her free time.",
+            "The sun rises in the east."
+          ]
+        },
+        {
+          "layer": 2,
+          "head": 3,
+          "explanation": "This head focuses on coordinating conjunctions indicating alternatives or choices, such as 'either' and 'neither'.",
+          "sample_positives": [
+            "You can choose either the red or the blue shirt.",
+            "Neither the rain nor the snow stopped the event.",
+            "Either you agree to the terms, or we will find another partner."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She loves reading books in the evening.",
+            "The quick brown fox jumps over the lazy dog."
+          ]
+        },
+        {
+          "layer": 4,
+          "head": 6,
+          "explanation": "This head focuses on conjunctions and coordinating phrases indicating alternatives or additions, such as 'or', 'and', and 'too'.",
+          "sample_positives": [
+            "She could choose to study biology or chemistry, depending on her interests.",
+            "The project was challenging and rewarding, offering new insights.",
+            "He was not only a skilled musician but also a talented artist."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, looking out the window.",
+            "Yesterday, the weather was sunny and warm, perfect for a picnic.",
+            "She enjoys reading novels in her free time."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 24,
+      "canonical_label": "Lists, sequences, and connecting punctuation",
+      "n_members": 3,
+      "agreement": 0.934565544128418,
+      "specificity": 0.8,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          5,
+          8
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 5,
+          "head": 8,
+          "explanation": "This head focuses on linking elements in lists or sequences, often attending to conjunctions or delimiters connecting related items.",
+          "sample_positives": [
+            "The recipe calls for flour, sugar, and eggs; mix them thoroughly.",
+            "In the meeting, we discussed budget cuts, project timelines, and staffing issues.",
+            "She bought apples, oranges, and bananas from the market."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He was reading a book quietly in the corner.",
+            "She smiled as she looked out the window."
+          ]
+        },
+        {
+          "layer": 1,
+          "head": 11,
+          "explanation": "This head focuses on delimiter tokens, particularly quotation marks and commas, within lists or sequences of named entities or items.",
+          "sample_positives": [
+            "The conference featured speakers like 'Dr. Smith', 'Prof. Johnson', and 'Dr. Lee'.",
+            "Famous authors include 'J.K. Rowling', 'George R.R. Martin', and 'Tolkien'.",
+            "The menu offers 'pasta', 'salad', 'soup', and 'dessert'."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading novels and hiking in the mountains.",
+            "The weather today is sunny with a chance of rain."
+          ]
+        },
+        {
+          "layer": 8,
+          "head": 0,
+          "explanation": "This head focuses on enumerations and lists, particularly attending to conjunctions and punctuation that separate items.",
+          "sample_positives": [
+            "The menu includes pasta, salad, and dessert.",
+            "He bought apples, oranges, bananas, and grapes.",
+            "The conference will cover AI, machine learning, and data science."
+          ],
+          "sample_negatives": [
+            "She enjoys reading books.",
+            "The sky is blue.",
+            "He went to the store."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "canonical_label": "Transitions and structural boundaries",
+      "n_members": 2,
+      "agreement": 0.9510042667388916,
+      "specificity": 0.75,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          11,
+          11
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 11,
+          "head": 11,
+          "explanation": "This head focuses on tokens indicating transitions or separations, such as conjunctions, delimiters, and punctuation in complex or enumerative contexts.",
+          "sample_positives": [
+            "The project includes several phases: planning, execution, and evaluation.",
+            "He said, 'I'll be there soon,' and left immediately.",
+            "The ingredients are sugar, flour, eggs, and butter."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She loves reading books.",
+            "He walked to the store."
+          ]
+        },
+        {
+          "layer": 0,
+          "head": 10,
+          "explanation": "This head focuses on repeated tokens, especially delimiters and technical terms, indicating structural or thematic boundaries.",
+          "sample_positives": [
+            "The project was divided into phases: planning, execution, and review: each phase had specific goals.",
+            "In the report, the sections were clearly marked: Introduction, Methods, Results, and Discussion.",
+            "The submarine's design includes advanced sonar systems, torpedoes, and stealth technology: all critical for modern warfare."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, looking out the window at the birds.",
+            "She enjoys reading novels and often spends her weekends at the library.",
+            "The weather today is sunny with a slight breeze, perfect for a picnic."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 16,
+      "canonical_label": "Relative clauses and conditional statements",
+      "n_members": 2,
+      "agreement": 0.9482791423797607,
+      "specificity": 0.8,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          8,
+          4
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 8,
+          "head": 4,
+          "explanation": "This head focuses on relative clauses introduced by 'which', indicating additional information about a preceding noun or noun phrase.",
+          "sample_positives": [
+            "The book, which was published last year, became a bestseller.",
+            "The car, which he bought recently, is very fast.",
+            "The city, which is known for its architecture, attracts many tourists."
+          ],
+          "sample_negatives": [
+            "The book was published last year and became a bestseller.",
+            "He bought a new car recently that is very fast.",
+            "The city is known for its architecture and attracts many tourists."
+          ]
+        },
+        {
+          "layer": 7,
+          "head": 9,
+          "explanation": "This head focuses on tokens introducing relative clauses or conditional statements, indicating relationships or conditions.",
+          "sample_positives": [
+            "The book, which was published last year, became a bestseller.",
+            "If the weather improves, we will go hiking tomorrow.",
+            "The man whom you met yesterday is my uncle."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading novels in her free time.",
+            "The sun sets in the west."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 17,
+      "canonical_label": "Technical terms and scientific proper nouns",
+      "n_members": 2,
+      "agreement": 0.9450042247772217,
+      "specificity": 0.8333333333333334,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          7,
+          10
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 7,
+          "head": 10,
+          "explanation": "This head focuses on technical terms and proper nouns, particularly those related to scientific or esoteric concepts.",
+          "sample_positives": [
+            "The Schr\u00f6dinger equation is fundamental in quantum mechanics, describing how the quantum state of a physical system changes over time.",
+            "Alchemy, often associated with Hermes Trismegistus, involves the transformation of base metals into noble metals.",
+            "The Pythagorean theorem is a fundamental relation in Euclidean geometry among the three sides of a right triangle."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "She baked a delicious apple pie for the family gathering on Sunday afternoon.",
+            "The weather forecast predicts rain and thunderstorms for the entire weekend."
+          ]
+        },
+        {
+          "layer": 0,
+          "head": 8,
+          "explanation": "This head focuses on technical terms related to engineering and physics, such as 'reactor', 'armor', and measurement units.",
+          "sample_positives": [
+            "The fusion reactor achieved a temperature of 100 million degrees Celsius.",
+            "The armor plating was reinforced with titanium alloy for extra durability.",
+            "The satellite orbits at an altitude of 500 kilometers above the Earth's surface."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring contentedly.",
+            "She enjoys reading novels and painting landscapes in her free time.",
+            "The weather today is sunny with a slight breeze."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 18,
+      "canonical_label": "Comparative and contrasting semantic elements",
+      "n_members": 2,
+      "agreement": 0.9414263367652893,
+      "specificity": 0.8,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 8,
+          "head": 8,
+          "explanation": "This head focuses on comparative and contrasting elements, particularly quantities, languages, and real versus fictional distinctions.",
+          "sample_positives": [
+            "The temperature ranged from 20 to 30 degrees Celsius, making it a pleasant day.",
+            "The book was translated from French to English, capturing the essence of the original.",
+            "In the debate, the real issues were overshadowed by fictional narratives."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight.",
+            "She loves to paint landscapes and portraits in her free time.",
+            "The meeting was scheduled for 3 PM in the main conference room."
+          ]
+        },
+        {
+          "layer": 8,
+          "head": 10,
+          "explanation": "This head focuses on comparative and contrasting semantic structures, often attending to terms indicating comparisons or distinctions.",
+          "sample_positives": [
+            "The novel explores themes of freedom and captivity, contrasting the protagonist's desires with societal constraints.",
+            "In the debate, the first speaker argued for economic growth, while the second emphasized environmental sustainability.",
+            "The study compared the effects of two diets, highlighting the differences in health outcomes."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the warm sunlight streaming through the window.",
+            "She loves painting landscapes, often spending hours capturing the beauty of nature.",
+            "The conference focused on recent advancements in artificial intelligence and machine learning."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 19,
+      "canonical_label": "Temporal and decision-related expressions",
+      "n_members": 2,
+      "agreement": 0.9359761476516724,
+      "specificity": 0.75,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          7,
+          8
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 7,
+          "head": 8,
+          "explanation": "This head focuses on temporal and decision-related terms, particularly deadlines and decisions, indicating urgency or pivotal moments.",
+          "sample_positives": [
+            "The project deadline is next Friday, and everyone is working overtime.",
+            "After much deliberation, the decision was made to expand the business internationally.",
+            "The deadline for the submission of the thesis is looming, causing stress among students."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, enjoying the afternoon sun.",
+            "She loves reading novels and often visits the library.",
+            "The weather today is sunny with a chance of rain in the evening."
+          ]
+        },
+        {
+          "layer": 5,
+          "head": 2,
+          "explanation": "This head focuses on temporal expressions indicating a point of change or transition, such as 'until' and 'according to'.",
+          "sample_positives": [
+            "The project was delayed until 2022, when new funding was secured.",
+            "It wasn't until the 1990s that the technology became widely available.",
+            "According to the report, the policy will change next year."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat, purring contentedly.",
+            "She enjoys reading books about history and science.",
+            "The weather today is sunny with a slight breeze."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 21,
+      "canonical_label": "Historical and cultural named entities and dates",
+      "n_members": 2,
+      "agreement": 0.9379681348800659,
+      "specificity": 0.7142857142857143,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          5,
+          10
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 5,
+          "head": 10,
+          "explanation": "This head focuses on legal and historical event references, particularly named entities and significant dates.",
+          "sample_positives": [
+            "The landmark case of Brown v. Board of Education changed American history.",
+            "On July 20, 1969, Neil Armstrong set foot on the moon.",
+            "The Treaty of Versailles was signed in 1919, ending World War I."
+          ],
+          "sample_negatives": [
+            "She enjoys reading novels on rainy afternoons.",
+            "The cat sat on the mat, purring contentedly.",
+            "He cooked a delicious meal using fresh ingredients."
+          ]
+        },
+        {
+          "layer": 0,
+          "head": 2,
+          "explanation": "This head focuses on named entities, particularly geographic locations and cultural references, often within historical or descriptive contexts.",
+          "sample_positives": [
+            "The Eiffel Tower in Paris is a renowned landmark attracting millions of tourists each year.",
+            "In 1945, the United Nations was established in San Francisco to promote international cooperation.",
+            "The Great Wall of China stretches over 13,000 miles and is a symbol of ancient Chinese civilization."
+          ],
+          "sample_negatives": [
+            "She enjoys reading books and painting in her free time.",
+            "The cat sat on the mat, purring contentedly.",
+            "He quickly solved the math problem without any assistance."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 23,
+      "canonical_label": "Initial segments of acronyms and named entities",
+      "n_members": 2,
+      "agreement": 0.9637051224708557,
+      "specificity": 0.7142857142857143,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          4,
+          11
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 4,
+          "head": 11,
+          "explanation": "This head focuses on the initial letters of acronyms and abbreviations, often within named entities or technical terms.",
+          "sample_positives": [
+            "The CEO of IBM announced a new AI initiative.",
+            "NASA's latest mission to Mars is set to launch next year.",
+            "The WHO has issued new guidelines on global health."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading novels in her free time.",
+            "The weather today is sunny and warm."
+          ]
+        },
+        {
+          "layer": 0,
+          "head": 3,
+          "explanation": "This head focuses on the initial segments of named entities, particularly proper nouns and technical terms.",
+          "sample_positives": [
+            "The famous physicist Albert Einstein revolutionized science.",
+            "The software uses the TensorFlow library for machine learning.",
+            "The novel 'Pride and Prejudice' by Jane Austen is a classic."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He quickly ran to the store.",
+            "It was a sunny day in the park."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 25,
+      "canonical_label": "Contrastive conjunctions and transitional adverbs",
+      "n_members": 2,
+      "agreement": 0.9606615304946899,
+      "specificity": 0.8,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 6,
+          "head": 3,
+          "explanation": "This head focuses on contrasting conjunctions and punctuation indicating shifts or alternatives in narrative or argument structure.",
+          "sample_positives": [
+            "The project was not only successful, but it also set new standards.",
+            "If the weather is bad, then we will postpone the event.",
+            "He was offered a promotion, but he declined it."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading books in her free time.",
+            "The sun rises in the east."
+          ]
+        },
+        {
+          "layer": 2,
+          "head": 5,
+          "explanation": "This head focuses on transitional or contrastive adverbs and conjunctions indicating shifts or exceptions in context.",
+          "sample_positives": [
+            "The project was completed on time, however, the budget was exceeded.",
+            "Despite the rain, the event was a success.",
+            "She wanted to go, yet she stayed home."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He enjoys reading books about history.",
+            "The sun rises in the east."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 26,
+      "canonical_label": "Possessive constructions and causal actions",
+      "n_members": 2,
+      "agreement": 0.966241717338562,
+      "specificity": 0.8,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 1,
+          "head": 0,
+          "explanation": "This head focuses on possessive constructions, attending to the possessive marker indicating ownership or association.",
+          "sample_positives": [
+            "The team's victory was celebrated by everyone.",
+            "Sarah's book collection is quite impressive.",
+            "The company's annual report was released yesterday."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "He quickly ran to the store.",
+            "The sun sets in the west."
+          ]
+        },
+        {
+          "layer": 2,
+          "head": 8,
+          "explanation": "This head focuses on possessive constructions and causal actions, attending to possessive markers and verbs indicating causation or action initiation.",
+          "sample_positives": [
+            "The scientist's discovery revolutionized the field of genetics.",
+            "As the CEO's decision impacted the market, investors reacted swiftly.",
+            "The artist's unique style was evident in every brushstroke."
+          ],
+          "sample_negatives": [
+            "The sun set over the horizon, painting the sky in hues of orange.",
+            "She walked through the park, enjoying the crisp autumn air.",
+            "The book was on the table, untouched and gathering dust."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 27,
+      "canonical_label": "Sequences of named entities and personal names",
+      "n_members": 2,
+      "agreement": 0.9533793926239014,
+      "specificity": 0.7142857142857143,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          6,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 6,
+          "head": 6,
+          "explanation": "This head focuses on sequences of named entities, particularly Polish names, and the end-of-sequence marker.",
+          "sample_positives": [
+            "Jan Kowalski, Maria Nowak, Piotr Zielinski, <unk>",
+            "Anna Wisniewska, Tomasz Lewandowski, <unk>",
+            "Krzysztof Krawczyk, <unk>, Wojciech Szczesny, <unk>"
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She bought a new car yesterday.",
+            "The weather is sunny and warm today."
+          ]
+        },
+        {
+          "layer": 1,
+          "head": 2,
+          "explanation": "This head focuses on named entities, particularly personal names, within lists or sequences of names.",
+          "sample_positives": [
+            "Alice, Bob, Charlie, and David attended the meeting.",
+            "The award was given to John, Paul, George, and Ringo.",
+            "Famous authors include J.K. Rowling, George R.R. Martin, and J.R.R. Tolkien."
+          ],
+          "sample_negatives": [
+            "The quick brown fox jumps over the lazy dog.",
+            "In the beginning, there was light.",
+            "She enjoys reading books and watching movies."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": 28,
+      "canonical_label": "Quoted text and semantic boundaries",
+      "n_members": 2,
+      "agreement": 0.9382518529891968,
+      "specificity": 0.8,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "examples": [
+        {
+          "layer": 3,
+          "head": 1,
+          "explanation": "This head focuses on quoted or bracketed terms, often indicating specific entities, concepts, or technical terms within a context.",
+          "sample_positives": [
+            "The term 'quantum entanglement' is often misunderstood in popular science discussions.",
+            "He referred to the 'Higgs boson' as a pivotal discovery in physics.",
+            "The 'Declaration of Independence' is a foundational document in American history."
+          ],
+          "sample_negatives": [
+            "The cat sat on the mat.",
+            "She enjoys reading novels in her free time.",
+            "The weather today is sunny and warm."
+          ]
+        },
+        {
+          "layer": 2,
+          "head": 6,
+          "explanation": "This head focuses on quotation marks and punctuation indicating direct speech or quoted text, emphasizing semantic boundaries and context shifts.",
+          "sample_positives": [
+            "He said, \"It's a beautiful day,\" and smiled.",
+            "The sign read: \"No entry beyond this point.\"",
+            "She whispered, \"I have a secret,\" before leaving."
+          ],
+          "sample_negatives": [
+            "The sun rises in the east and sets in the west.",
+            "Water boils at 100 degrees Celsius under normal conditions.",
+            "Cats are known for their independence and curiosity."
+          ]
+        }
+      ]
+    }
+  ],
+  "n_clusters": 29,
+  "total_heads": 122
+}

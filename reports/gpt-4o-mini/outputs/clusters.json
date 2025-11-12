@@ -1,0 +1,572 @@
+{
+  "clusters": [
+    {
+      "cluster_id": 11,
+      "canonical_label": "Named entities, quantities, and significant actions",
+      "n_members": 26,
+      "agreement": 0.899931013584137,
+      "specificity": 0.8333333333333334,
+      "coverage": 26,
+      "sample_heads": [
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          7,
+          4
+        ]
+      ]
+    },
+    {
+      "cluster_id": 13,
+      "canonical_label": "Quantities, numerical expressions, and temporal indicators",
+      "n_members": 11,
+      "agreement": 0.9080814123153687,
+      "specificity": 0.8333333333333334,
+      "coverage": 11,
+      "sample_heads": [
+        [
+          11,
+          3
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          11,
+          4
+        ]
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "canonical_label": "Action verbs and causal relationships",
+      "n_members": 11,
+      "agreement": 0.953370988368988,
+      "specificity": 0.8,
+      "coverage": 11,
+      "sample_heads": [
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          6,
+          11
+        ]
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "canonical_label": "Named entities, technical terms, and contextual relationships",
+      "n_members": 9,
+      "agreement": 0.9563636779785156,
+      "specificity": 0.8571428571428571,
+      "coverage": 9,
+      "sample_heads": [
+        [
+          11,
+          11
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "canonical_label": "Temporal expressions and numerical quantities",
+      "n_members": 9,
+      "agreement": 0.9337253570556641,
+      "specificity": 0.8,
+      "coverage": 9,
+      "sample_heads": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "cluster_id": 15,
+      "canonical_label": "Relationships and connections in complex structures",
+      "n_members": 7,
+      "agreement": 0.8969311118125916,
+      "specificity": 0.6666666666666666,
+      "coverage": 7,
+      "sample_heads": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "canonical_label": "Numerical quantities and temporal expressions",
+      "n_members": 7,
+      "agreement": 0.965923011302948,
+      "specificity": 0.8,
+      "coverage": 7,
+      "sample_heads": [
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "canonical_label": "Named entities and temporal expressions",
+      "n_members": 6,
+      "agreement": 0.9690807461738586,
+      "specificity": 0.8,
+      "coverage": 6,
+      "sample_heads": [
+        [
+          9,
+          8
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          3,
+          10
+        ]
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "canonical_label": "Named entities and temporal expressions",
+      "n_members": 6,
+      "agreement": 0.9309143424034119,
+      "specificity": 0.8,
+      "coverage": 6,
+      "sample_heads": [
+        [
+          10,
+          0
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "canonical_label": "Numerical quantities and technical terminology",
+      "n_members": 5,
+      "agreement": 0.9701239466667175,
+      "specificity": 0.8,
+      "coverage": 5,
+      "sample_heads": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "cluster_id": 19,
+      "canonical_label": "Temporal expressions and relational quantities",
+      "n_members": 5,
+      "agreement": 0.9184473156929016,
+      "specificity": 0.8,
+      "coverage": 5,
+      "sample_heads": [
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "canonical_label": "Thematic introductions and initial topic indicators",
+      "n_members": 4,
+      "agreement": 0.9579501152038574,
+      "specificity": 0.8333333333333334,
+      "coverage": 4,
+      "sample_heads": [
+        [
+          11,
+          8
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "cluster_id": 16,
+      "canonical_label": "Named entities and technical terminology",
+      "n_members": 4,
+      "agreement": 0.9277459383010864,
+      "specificity": 0.8,
+      "coverage": 4,
+      "sample_heads": [
+        [
+          7,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "canonical_label": "Named entities, temporal expressions, and quantities",
+      "n_members": 4,
+      "agreement": 0.9637412428855896,
+      "specificity": 0.8333333333333334,
+      "coverage": 4,
+      "sample_heads": [
+        [
+          10,
+          2
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "canonical_label": "Technical terms and numerical quantities",
+      "n_members": 4,
+      "agreement": 0.970155656337738,
+      "specificity": 0.8,
+      "coverage": 4,
+      "sample_heads": [
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "cluster_id": 18,
+      "canonical_label": "Technical terms, quantities, and causal relationships",
+      "n_members": 4,
+      "agreement": 0.927372932434082,
+      "specificity": 0.8333333333333334,
+      "coverage": 4,
+      "sample_heads": [
+        [
+          8,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "canonical_label": "Delimiters and contextual framing in dialogue",
+      "n_members": 3,
+      "agreement": 0.9628992676734924,
+      "specificity": 0.6666666666666666,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          9,
+          11
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "canonical_label": "Modifiers and contextual qualifiers",
+      "n_members": 3,
+      "agreement": 0.955548107624054,
+      "specificity": 0.75,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "cluster_id": 20,
+      "canonical_label": "Action verbs and auxiliary linking phrases",
+      "n_members": 3,
+      "agreement": 0.9333815574645996,
+      "specificity": 0.8333333333333334,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          5,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "canonical_label": "Temporal expressions and significant events",
+      "n_members": 3,
+      "agreement": 0.9838381409645081,
+      "specificity": 0.8,
+      "coverage": 3,
+      "sample_heads": [
+        [
+          2,
+          9
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "cluster_id": 17,
+      "canonical_label": "Action verbs and technical process terms",
+      "n_members": 2,
+      "agreement": 0.971596896648407,
+      "specificity": 0.8333333333333334,
+      "coverage": 2,
+      "sample_heads": [
+        [
+          9,
+          10
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    }
+  ],
+  "n_clusters": 21,
+  "total_heads": 136
+}

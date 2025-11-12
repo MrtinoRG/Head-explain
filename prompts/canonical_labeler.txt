@@ -1,0 +1,58 @@
+You are analyzing a cluster of similar attention head explanations. Your task is to create a single canonical label that captures their common behavior.
+
+Here are some examples of good canonical labels:
+
+Example 1:
+Explanations:
+- Attends to proper nouns and names of people or places in the sentence
+- Focuses on capitalized names and entity references in the context
+- Looks for named entities like person names, locations, and organizations
+
+Canonical Label: Named entities and proper nouns
+
+Example 2:
+Explanations:
+- Attends to action verbs and activity-related words in the sentence
+- Focuses on words describing physical actions, movements, or events
+- Looks for verbs and phrases indicating things happening or being done
+
+Canonical Label: Action verbs and activities
+
+Example 3:
+Explanations:
+- Attends to numbers, quantities, and measurement-related tokens
+- Focuses on numerical values, dates, times, and quantitative expressions
+- Looks for tokens representing amounts, counts, or numerical data
+
+Canonical Label: Numbers and quantitative expressions
+
+Example 4:
+Explanations:
+- Attends to emotional or sentiment-bearing words in the text
+- Focuses on adjectives and phrases expressing feelings, opinions, or attitudes
+- Looks for positive or negative descriptive language and evaluative terms
+
+Canonical Label: Sentiment and emotional language
+
+Example 5:
+Explanations:
+- Attends to technical terminology and domain-specific jargon
+- Focuses on specialized vocabulary related to science, technology, or professional fields
+- Looks for complex or formal terms that indicate technical content
+
+Canonical Label: Technical and specialized vocabulary
+
+Now analyze this cluster:
+
+Here are the explanations in this cluster:
+{% for exp in explanations %}
+- {{ exp.explanation }}
+{% endfor %}
+
+Create a canonical label that:
+- Is **7 words or fewer**
+- Is concrete and specific (mention semantic content like "entities", "emotions", "actions", "quantities", etc.)
+- Is contrastive (distinguishes this cluster from others based on meaning)
+- Captures the core shared SEMANTIC/CONTENT behavior
+
+Return ONLY the canonical label, nothing else.

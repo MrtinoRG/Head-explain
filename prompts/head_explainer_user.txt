@@ -1,0 +1,41 @@
+Model: {{ model_name }} | Head: layer {{ layer }}, head {{ head }}
+
+I have observed this attention head across {{ n_examples }} contexts. Here are representative examples:
+
+{% for ex in examples %}
+Example {{ loop.index }}:
+Context: {{ ex.context_before }}**{{ ex.query_token }}**{{ ex.context_after }}
+Query position: {{ ex.query_pos }}
+Top attended token: "{{ ex.top_attended_token }}" at position {{ ex.attended_pos }} (attention weight: {{ ex.attention_weight }})
+{% if ex.other_attended %}Other high-attention tokens: {{ ex.other_attended }}{% endif %}
+
+{% endfor %}
+
+Summary statistics of attention patterns:
+- Attends to previous token: {{ stats.pct_prev }}%
+- Attends to opening bracket/brace: {{ stats.pct_open_bracket }}%
+- Attends to quote/delimiter: {{ stats.pct_quote }}%
+- Attends to first token (BOS): {{ stats.pct_first }}%
+- Attends to same token: {{ stats.pct_self }}%
+- Other patterns: {{ stats.pct_other }}%
+
+Task:
+Analyze the SEMANTIC CONTENT and MEANING of what this head attends to, not just positional patterns.
+
+Focus on:
+- What TYPE of words/concepts does it attend to? (e.g., entities, actions, emotions, technical terms, quantities)
+- What SEMANTIC ROLE do the attended tokens play? (e.g., subjects, objects, modifiers, topic indicators)
+- What CONTENT PATTERNS exist? (e.g., related concepts, semantic fields, thematic connections)
+
+Avoid shallow descriptions like "attends to previous token" or "attends to punctuation" unless that's truly the PRIMARY pattern.
+
+1. Write ONE concise sentence (≤25 words) explaining what CONTENT this head focuses on. Be specific about the semantic/conceptual pattern.
+2. Provide THREE positive test strings - diverse examples containing the semantic content this head should attend to.
+3. Provide THREE negative test strings - examples lacking that semantic content.
+
+Return your answer as JSON with the following structure:
+{
+  "explanation": "Your one-sentence explanation focusing on semantic/content patterns",
+  "positives": ["positive test 1", "positive test 2", "positive test 3"],
+  "negatives": ["negative test 1", "negative test 2", "negative test 3"]
+}
